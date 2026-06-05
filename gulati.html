@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HS Electronics</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<style>
+/* Footer Styles */
+.footer {
+  background-color: #1f2937;
+  color: #f3f4f6;
+  padding: 4rem 0 2rem;
+  margin-top: 4rem;
+}
+
+.footer-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 3rem;
+  margin-bottom: 3rem;
+}
+
+.footer-section h3 {
+  color: #fff;
+  font-size: 1.25rem;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+}
+
+.footer-section p {
+  color: #9ca3af;
+  line-height: 1.6;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 0.75rem;
+}
+
+.footer-section ul li a {
+  color: #9ca3af;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-section ul li a:hover {
+  color: #fff;
+}
+
+.contact-info li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: #9ca3af;
+}
+
+.contact-info li svg {
+  flex-shrink: 0;
+}
+
+.footer-bottom {
+  border-top: 1px solid #374151;
+  padding-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.social-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.social-link {
+  color: #9ca3af;
+  transition: color 0.3s ease;
+}
+
+.social-link:hover {
+  color: #fff;
+}
+
+.copyright {
+  color: #9ca3af;
+  text-align: center;
+  font-size: 0.875rem;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 3rem 0 1.5rem;
+  }
+
+  .footer-grid {
+    gap: 2rem;
+  }
+
+  .footer-section {
+    text-align: center;
+  }
+
+  .contact-info li {
+    justify-content: center;
+  }
+}
+
+
+
+/* Retail Stores Section */
+.retail-stores {
+  padding: 4rem 0;
+  background-color: #f8f9fa;
+}
+
+.store-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.store-container h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #1f2937;
+  margin-bottom: 3rem;
+}
+
+.stores-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.store-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.store-card:hover {
+  transform: translateY(-5px);
+}
+
+.store-card h3 {
+  color: #1f2937;
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.store-details {
+  color: #4b5563;
+}
+
+.store-details p {
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.timing {
+  margin: 1.5rem 0;
+  padding: 1rem;
+  background-color: #f3f4f6;
+  border-radius: 0.5rem;
+}
+
+.timing p {
+  margin-bottom: 0.5rem;
+}
+
+.timing strong {
+  color: #1f2937;
+}
+
+.phone {
+  color: #4f46e5;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .store-container h2 {
+    font-size: 2rem;
+  }
+  
+  .stores-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* Retail Stores Section */
+.retail-stores {
+  padding: 4rem 0;
+  background-color: #f8f9fa;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)), url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200"><text x="50%" y="50%" font-family="Arial" font-size="14" fill="%23e5e7eb" text-anchor="middle" dominant-baseline="middle">Gulati Readymade</text></svg>');
+  background-repeat: repeat;
+  background-size: 200px 200px;
+}
+
+
+
+
+</style>
+
+
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-left">
+        <button class="menu-btn" id="menuBtn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+        </button>
+        <h1>HS Electronics</h1>
+      </div>
+      <div class="nav-middle" id="navLinks">
+        <a href="gulati.html" class="active">Home</a>
+        <a href="products.html">Products</a>
+        <a href="categories.html">Categories</a>
+        <a href="about.html">About</a>
+      </div>
+      <div class="nav-right">
+        <a href="login.html" class="icon-btn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </a>
+        <a href="cart.html" class="icon-btn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <div class="product-slider">
+      <div class="slider-container" id="sliderContainer">
+        <div class="slide">
+          <img src="https://images.samsung.com/is/image/samsung/assets/in/2202/pcd/smp/PCD_B_KV_Merchandising_264x264_mo.png?$264_264_PNG$">
+          <div class="slide-info">
+            <h3>Samsung</h3>
+            <p>₹1299</p>
+          </div>
+        </div>
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab" alt="Cotton T-Shirt">
+          <div class="slide-info">
+            <h3>Redmi</h3>
+            <p>₹499</p>
+          </div>
+        </div>
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80" alt="Cargo Pants">
+          <div class="slide-info">
+            <h3>Apple</h3>
+            <p>₹999</p>
+          </div>
+        </div>
+      </div>
+      <button class="slider-btn prev" id="prevBtn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+      </button>
+      <button class="slider-btn next" id="nextBtn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+      </button>
+    </div>
+
+   
+    <section class="categories">
+      <h2>Featured Categories</h2>
+      <div class="categories-grid">
+        <a href="shoes.html" style="text-decoration: none;">
+          <div class="category-card" id="shoesCategory">
+            <div class="category-image">
+              <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff" alt="Shoes Category">
+            </div>
+            <div class="category-info">
+              <h3>Smartphones</h3>
+              <p>Explore our collection</p>
+            </div>
+          </div>
+        </a>
+
+        <a href="shirts.html" style="text-decoration: none;">
+          <div class="category-card" id="ShirtsCategory">
+            <div class="category-image">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROY0JU5rJe-HmIXB4Urn6-PJOx3LZsMNDLHA&s" alt="Shirts Category">
+            </div>
+            <div class="category-info">
+              <h3>Shirts</h3>
+              <p>Explore our collection</p>
+            </div>
+          </div>
+        </a>
+
+        <a href="jeans.html" style="text-decoration: none;">
+          <div class="category-card" id="JeansCategory">
+            <div class="category-image">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6qygupTw6YAPkP-YtT5VL8zTTLUjRPE_rUA&s" alt="Jeans Category">
+            </div>
+            <div class="category-info">
+              <h3>Jeans</h3>
+              <p>Explore our collection</p>
+            </div>
+          </div>
+        </a>
+
+        <a href="tshirt.html" style="text-decoration: none;">
+          <div class="category-card" id="tshirtCategory">
+            <div class="category-image">
+              <img src="https://tse1.mm.bing.net/th?id=OIP.rBVY5MeA4Ik9yKiH-dzv3wHaJ3&pid=Api&P=0&h=180" alt="T-Shirts Category">
+            </div>
+            <div class="category-info">
+              <h3>T-Shirts</h3>
+              <p>Explore our collection</p>
+            </div>
+          </div>
+        </a>
+
+        <a href="cargos.html" style="text-decoration: none;">
+          <div class="category-card" id="CargosCategory">
+            <div class="category-image">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzxIQoZgjuzVD-1ODebchtbcgy95RpvbMQpQ&s" alt="Cargos Category">
+            </div>
+            <div class="category-info">
+              <h3>Cargos</h3>
+              <p>Explore our collection</p>
+            </div>
+          </div>
+        </a>
+
+        <a href="kurtas.html" style="text-decoration: none;">
+          <div class="category-card" id="KurtasCategory">
+            <div class="category-image">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-ceY0R_sK6RFOrYxTu6veWT8niIYsHwaIdg&s" alt="Kurtas Category">
+            </div>
+            <div class="category-info">
+              <h3>Kurtas</h3>
+              <p>Explore our collection</p>
+            </div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+
+        
+  </main>
+  
+
+  <section class="retail-stores">
+    <div class="store-container">
+      <h2>Our Retail Stores</h2>
+      <div class="stores-grid">
+        <div class="store-card">
+          <h3>Lucknow Store</h3>
+          <div class="store-details">
+            <p class="address">123 Hazratganj, Lucknow, Uttar Pradesh</p>
+            <div class="timing">
+              <p><strong>Timings:</strong></p>
+              <p>Monday - Saturday: 10:00 AM - 9:00 PM</p>
+              <p>Sunday: 11:00 AM - 7:00 PM</p>
+            </div>
+            <p class="phone">Phone: +91 522 2345678</p>
+          </div>
+        </div>
+
+        <div class="store-card">
+          <h3>Delhi Store</h3>
+          <div class="store-details">
+            <p class="address">45 Connaught Place, New Delhi</p>
+            <div class="timing">
+              <p><strong>Timings:</strong></p>
+              <p>Monday - Saturday: 10:00 AM - 9:00 PM</p>
+              <p>Sunday: 11:00 AM - 8:00 PM</p>
+            </div>
+            <p class="phone">Phone: +91 11 23456789</p>
+          </div>
+        </div>
+
+        <div class="store-card">
+          <h3>Agra Store</h3>
+          <div class="store-details">
+            <p class="address">78 Sadar Bazaar, Agra, Uttar Pradesh</p>
+            <div class="timing">
+              <p><strong>Timings:</strong></p>
+              <p>Monday - Saturday: 10:00 AM - 9:00 PM</p>
+              <p>Sunday: 11:00 AM - 7:00 PM</p>
+            </div>
+            <p class="phone">Phone: +91 562 2345678</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <div class="login-page" id="loginPage">
+    <div class="login-container">
+      <div class="login-header">
+        <div class="login-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </div>
+        <h2>Sign in to your account</h2>
+      </div>
+      <form id="loginForm" class="login-form">
+        <div class="form-group">
+          <input type="email" id="email" required placeholder="Email address">
+        </div>
+        <div class="form-group">
+          <input type="password" id="password" required placeholder="Password">
+        </div>
+        <button type="submit">Sign in</button>
+      </form>
+    </div>
+  </div>
+
+ 
+  </div>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-grid">
+        <div class="footer-section">
+          <h3>About Us</h3>
+          <p>Gulati Readymade - Your trusted destination for quality fashion since 1990. We bring you the latest trends with uncompromising quality.</p>
+        </div>
+        
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="products.html">New Arrivals</a></li>
+            <li><a href="categories.html">Shop by Category</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#">Size Guide</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h3>Customer Support</h3>
+          <ul>
+            <li><a href="#">Shipping Information</a></li>
+            <li><a href="#">Returns & Exchange</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Track Order</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h3>Contact Us</h3>
+          <ul class="contact-info">
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              123 Fashion Street, New Delhi
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              +91 98765 43210
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              info@gulatireadymade.com
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="social-links">
+          <a href="#" class="social-link">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" class="social-link">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" class="social-link">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+          </a>
+        </div>
+        <p class="copyright">© 2024 Gulati Readymade. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Categories - Gulati Readymade</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<style>
+.categories-page {
+  padding-top: 5rem;
+  min-height: calc(100vh - 4rem);
+  background-color: #f9fafb;
+}
+
+.categories-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.categories-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.categories-header h1 {
+  font-size: 2.5rem;
+  color: #1f2937;
+  margin-bottom: 1rem;
+}
+
+.categories-header p {
+  color: #6b7280;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.category-card {
+  background: white;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-8px);
+}
+
+.category-image {
+  position: relative;
+  height: 250px;
+  overflow: hidden;
+}
+
+.category-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.category-info {
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.category-info h3 {
+  font-size: 1.5rem;
+  color: #1f2937;
+  margin-bottom: 0.5rem;
+}
+
+.category-info p {
+  color: #6b7280;
+  margin-bottom: 1rem;
+}
+
+.category-stats {
+  display: flex;
+  justify-content: space-around;
+  padding: 1rem;
+  border-top: 1px solid #e5e7eb;
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat-number {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #4f46e5;
+}
+
+.stat-label {
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+.explore-btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background-color: #4f46e5;
+  color: white;
+  border-radius: 0.5rem;
+  text-decoration: none;
+  margin-top: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.explore-btn:hover {
+  background-color: #4338ca;
+}
+
+@media (max-width: 768px) {
+  .categories-header h1 {
+    font-size: 2rem;
+  }
+  
+  .categories-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-left">
+        <button class="menu-btn" id="menuBtn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+        </button>
+        <h1>Gulati Readymade</h1>
+      </div>
+      <div class="nav-middle" id="navLinks">
+        <a href="gulati.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="categories.html" class="active">Categories</a>
+        <a href="/about">About</a>
+      </div>
+      <div class="nav-right">
+        <a href="login.html" class="icon-btn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </a>
+        <a href="cart.html" class="icon-btn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="categories-page">
+    <div class="categories-container">
+      <div class="categories-header">
+        <h1>Shop by Category</h1>
+        <p>Explore our wide range of categories and find exactly what you're looking for</p>
+      </div>
+
+      <div class="categories-grid">
+        <div class="category-card">
+          <div class="category-image">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff" alt="Shoes">
+          </div>
+          <div class="category-info">
+            <h3>Shoes</h3>
+            <p>Step into style with our trendy footwear collection</p>
+            <div class="category-stats">
+              <div class="stat">
+                <div class="stat-number">50+</div>
+                <div class="stat-label">Products</div>
+              </div>
+              <div class="stat">
+                <div class="stat-number">4.8</div>
+                <div class="stat-label">Rating</div>
+              </div>
+            </div>
+            <a href="shoes.html" class="explore-btn">Explore Collection</a>
+          </div>
+        </div>
+
+        <div class="category-card">
+          <div class="category-image">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROY0JU5rJe-HmIXB4Urn6-PJOx3LZsMNDLHA&s" alt="Shirts">
+          </div>
+          <div class="category-info">
+            <h3>Shirts</h3>
+            <p>Classic and contemporary shirts for every occasion</p>
+            <div class="category-stats">
+              <div class="stat">
+                <div class="stat-number">100+</div>
+                <div class="stat-label">Products</div>
+              </div>
+              <div class="stat">
+                <div class="stat-number">4.9</div>
+                <div class="stat-label">Rating</div>
+              </div>
+            </div>
+            <a href="shirts.html" class="explore-btn">Explore Collection</a>
+          </div>
+        </div>
+
+        <div class="category-card">
+          <div class="category-image">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6qygupTw6YAPkP-YtT5VL8zTTLUjRPE_rUA&s" alt="Jeans">
+          </div>
+          <div class="category-info">
+            <h3>Jeans</h3>
+            <p>Perfect fit jeans for everyday comfort</p>
+            <div class="category-stats">
+              <div class="stat">
+                <div class="stat-number">75+</div>
+                <div class="stat-label">Products</div>
+              </div>
+              <div class="stat">
+                <div class="stat-number">4.7</div>
+                <div class="stat-label">Rating</div>
+              </div>
+            </div>
+            <a href="jeans.html" class="explore-btn">Explore Collection</a>
+          </div>
+        </div>
+
+        <div class="category-card">
+          <div class="category-image">
+            <img src="https://tse1.mm.bing.net/th?id=OIP.rBVY5MeA4Ik9yKiH-dzv3wHaJ3&pid=Api&P=0&h=180" alt="T-Shirts">
+          </div>
+          <div class="category-info">
+            <h3>T-Shirts</h3>
+            <p>Comfortable and stylish t-shirts for casual wear</p>
+            <div class="category-stats">
+              <div class="stat">
+                <div class="stat-number">120+</div>
+                <div class="stat-label">Products</div>
+              </div>
+              <div class="stat">
+                <div class="stat-number">4.8</div>
+                <div class="stat-label">Rating</div>
+              </div>
+            </div>
+            <a href="tshirt.html" class="explore-btn">Explore Collection</a>
+          </div>
+        </div>
+
+        <div class="category-card">
+          <div class="category-image">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzxIQoZgjuzVD-1ODebchtbcgy95RpvbMQpQ&s" alt="Cargos">
+          </div>
+          <div class="category-info">
+            <h3>Cargos</h3>
+            <p>Functional and fashionable cargo pants</p>
+            <div class="category-stats">
+              <div class="stat">
+                <div class="stat-number">40+</div>
+                <div class="stat-label">Products</div>
+              </div>
+              <div class="stat">
+                <div class="stat-number">4.6</div>
+                <div class="stat-label">Rating</div>
+              </div>
+            </div>
+            <a href="cargos.html" class="explore-btn">Explore Collection</a>
+          </div>
+        </div>
+
+        <div class="category-card">
+          <div class="category-image">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-ceY0R_sK6RFOrYxTu6veWT8niIYsHwaIdg&s" alt="Kurtas">
+          </div>
+          <div class="category-info">
+            <h3>Kurtas</h3>
+            <p>Traditional and modern kurtas for special occasions</p>
+            <div class="category-stats">
+              <div class="stat">
+                <div class="stat-number">60+</div>
+                <div class="stat-label">Products</div>
+              </div>
+              <div class="stat">
+                <div class="stat-number">4.9</div>
+                <div class="stat-label">Rating</div>
+              </div>
+            </div>
+            <a href="kurtas.html" class="explore-btn">Explore Collection</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
